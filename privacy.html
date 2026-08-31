@@ -75,10 +75,22 @@
               <span class="section-number">03</span>
               <h2>Flag artwork and network requests</h2>
               <p>
-                Vexilla requests country flag artwork from FlagCDN when those images are shown. As with an ordinary
-                web request, FlagCDN may receive information such as your IP address, request headers, and device or
-                browser-related request metadata under its own practices. Vexilla uses an on-device flag emoji when
-                network artwork is unavailable.
+                Vexilla includes its country information and map borders in the app, but it does not bundle a complete
+                library of flag image files. When full flag artwork is needed, the app requests a PNG image from
+                FlagCDN. As with an ordinary web request, FlagCDN may receive information such as your IP address,
+                request headers, and device-related request metadata under its own practices.
+              </p>
+              <p>
+                iOS and the network response may cache downloaded artwork, so a previously loaded image can sometimes
+                remain available without a new request. Vexilla does not guarantee that cached artwork will be
+                available offline. If a full flag image cannot be loaded, the app shows the country's Unicode flag
+                emoji instead; the bundled map borders remain available independently of flag artwork.
+              </p>
+              <p>
+                Flag artwork is provided through <a href="https://flagcdn.com/">FlagCDN</a>, a service created by
+                <a href="https://flagpedia.net/">Flagpedia</a> using source artwork from Wikimedia Commons. Flagpedia
+                describes the service as free for mobile apps and says it appreciates a backlink; this acknowledgment
+                is provided in that spirit.
               </p>
             </section>
 
