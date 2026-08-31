@@ -32,23 +32,16 @@
           <p class="policy-lede">
             Vexilla is designed to make learning geography enjoyable without requiring unnecessary personal data.
           </p>
-          <p class="effective-date">Effective August 12, 2026 · Pre-release policy</p>
+          <p class="effective-date">Effective August 31, 2026</p>
         </section>
-
-        <aside class="policy-notice glass-panel" aria-label="Pre-release notice">
-          <div class="notice-icon" aria-hidden="true">i</div>
-          <p>
-            <strong>Pre-release notice.</strong> Vexilla is still under development. This policy must be reviewed
-            against the final App Store build before release and updated if analytics, advertising, cloud sync, or
-            other data-processing features are added.
-          </p>
-        </aside>
 
         <div class="policy-layout">
           <nav class="policy-toc glass-panel" aria-label="Privacy policy sections">
             <span>ON THIS PAGE</span>
             <a href="#overview">Overview</a>
             <a href="#app-data">Information in the app</a>
+            <a href="#network">Flag artwork</a>
+            <a href="#game-center">Game Center</a>
             <a href="#support">Support messages</a>
             <a href="#purchases">App Store purchases</a>
             <a href="#sharing">Sharing and tracking</a>
@@ -63,8 +56,8 @@
               <span class="section-number">01</span>
               <h2>Overview</h2>
               <p>
-                This policy explains how the Vexilla iOS app and this support website handle information. Vexilla's
-                launch approach is to minimize data collection and avoid creating user accounts merely to learn flags.
+                This policy explains how the Vexilla iOS app and this support website handle information. Vexilla
+                minimizes data collection and does not require a Vexilla account or custom login to learn flags.
               </p>
             </section>
 
@@ -72,73 +65,101 @@
               <span class="section-number">02</span>
               <h2>Information in the app</h2>
               <p>
-                Vexilla is intended to store learning progress and app preferences on your device. The release build
-                will not require an account. If optional cloud synchronization or analytics is added, this policy and
-                the App Store privacy disclosures will be updated before that feature is released.
+                Vexilla stores learning progress, achievements, activity, preferences, free daily allowances, purchase
+                access status, and pending Game Center score submissions locally on your device. This information
+                supports app features and is not sent to a Vexilla-operated account or cloud service.
+              </p>
+            </section>
+
+            <section id="network">
+              <span class="section-number">03</span>
+              <h2>Flag artwork and network requests</h2>
+              <p>
+                Vexilla requests country flag artwork from FlagCDN when those images are shown. As with an ordinary
+                web request, FlagCDN may receive information such as your IP address, request headers, and device or
+                browser-related request metadata under its own practices. Vexilla uses an on-device flag emoji when
+                network artwork is unavailable.
+              </p>
+            </section>
+
+            <section id="game-center">
+              <span class="section-number">04</span>
+              <h2>Optional Game Center</h2>
+              <p>
+                Vexilla connects to Apple Game Center only after you choose to enable it. Apple and GameKit may process
+                your Game Center player identity, display name, authentication status, and eligible scores under
+                Apple's policies. Vexilla does not use Game Center as an app login or send your Game Center identity to
+                a Vexilla-operated server. Leaderboard availability depends on the Game Center services configured for
+                the app.
               </p>
             </section>
 
             <section id="support">
-              <span class="section-number">03</span>
+              <span class="section-number">05</span>
               <h2>Support and correction messages</h2>
               <p>
-                When you choose to contact support or report incorrect data, Vexilla may prepare an email containing
-                the country or territory, your description, a suggested correction, a source URL, and the app version.
-                You can review and edit that email before sending it through your email application.
+                When you choose to contact support, share feedback, or report incorrect data, Vexilla prepares an email
+                for you to review, edit, and explicitly send. Depending on the report type, it can include your chosen
+                description, topic, selected country or territory, suggested correction, source URL, Vexilla version
+                and build, and iOS version. Vexilla does not attach hidden diagnostic logs, a persistent device
+                identifier, or account credentials.
               </p>
               <p>
-                If you send the message, the support inbox receives your email address and the information you chose
-                to include. That information is used only to investigate the report, reply when appropriate, improve
-                Vexilla, and maintain an evidence trail for factual corrections.
+                Your email provider or Apple Mail handles delivery. If you send the message, the Vexilla support inbox
+                receives your sender address and the content you chose to include. That information is used only to
+                investigate the message, reply when appropriate, improve Vexilla, and maintain an evidence trail for
+                factual corrections.
               </p>
             </section>
 
             <section id="purchases">
-              <span class="section-number">04</span>
+              <span class="section-number">06</span>
               <h2>App Store purchases</h2>
               <p>
-                If Vexilla offers an in-app purchase, Apple processes the transaction. Vexilla does not receive your
-                payment-card number. Purchase entitlement information may be processed as needed to unlock features,
-                restore purchases, and respond to purchase-related support requests.
+                Vexilla offers a one-time lifetime Pro purchase through Apple's StoreKit. Apple processes the purchase
+                and payment. Vexilla receives and uses verified transaction and entitlement information needed to
+                unlock Pro features and restore access; it does not receive your full payment-card or bank details.
               </p>
             </section>
 
             <section id="sharing">
-              <span class="section-number">05</span>
+              <span class="section-number">07</span>
               <h2>Sharing, advertising, and tracking</h2>
               <p>
-                The planned initial release does not use third-party advertising or cross-app tracking. Vexilla does
-                not sell personal information. Information may be handled by service providers only when needed to
-                operate the App Store purchase system or deliver an email you choose to send.
+                Vexilla does not include advertising, cross-app tracking, third-party analytics, Firebase, Crashlytics,
+                or another third-party crash-reporting SDK. Vexilla does not sell personal information. Information is
+                processed by Apple, FlagCDN, or your email provider only for the optional services described above.
               </p>
               <p>
-                If advertising, analytics, or another third-party service is introduced later, this policy and the App
-                Store privacy disclosures will be updated before the change is released.
+                If these practices or services change, this policy and the relevant App Store privacy disclosures will
+                be updated to describe the change.
               </p>
             </section>
 
             <section id="retention">
-              <span class="section-number">06</span>
+              <span class="section-number">08</span>
               <h2>Retention and deletion</h2>
               <p>
-                Support messages are retained only as long as reasonably needed to investigate the issue, maintain a
-                correction record, respond to you, and protect the integrity of the support channel. You may request
-                deletion of a support message by emailing the address below from the same account that sent it.
+                Local app information remains on your device until the app removes it through its normal behavior or
+                you delete the app or its data. Support messages are retained only as long as reasonably needed to
+                investigate the issue, maintain a correction record, respond to you, and protect the integrity of the
+                support channel. You may request deletion of a support message by emailing the address below from the
+                same account that sent it.
               </p>
             </section>
 
             <section id="children">
-              <span class="section-number">07</span>
+              <span class="section-number">09</span>
               <h2>Children</h2>
               <p>
-                Vexilla is intended for a general audience and is not currently planned for Apple's Kids Category. The
-                app should not ask a child to create an account or provide personal information to use its core
+                Vexilla is intended for a general audience and is not in Apple's Kids Category. The app does not ask a
+                child to create a Vexilla account or provide personal information to use its core
                 learning features. A parent or guardian may contact support with questions or deletion requests.
               </p>
             </section>
 
             <section id="changes">
-              <span class="section-number">08</span>
+              <span class="section-number">10</span>
               <h2>Changes to this policy</h2>
               <p>
                 This policy may change when Vexilla's features or data practices change. The effective date at the top
@@ -147,7 +168,7 @@
             </section>
 
             <section id="contact">
-              <span class="section-number">09</span>
+              <span class="section-number">11</span>
               <h2>Contact</h2>
               <p>Questions about this policy or requests concerning a support message can be sent to:</p>
               <a class="email-address policy-email" href="mailto:vexilla.support@gmail.com">

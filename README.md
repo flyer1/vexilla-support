@@ -5,7 +5,7 @@ Official support and privacy website for the Vexilla iOS app.
 ## Pages
 
 - `index.html` — customer support and factual-correction guidance
-- `privacy.html` — pre-release privacy policy
+- `privacy.html` — privacy policy for the Vexilla iOS app and support site
 
 ## Deployment
 
@@ -16,12 +16,11 @@ Expected URLs after Pages is enabled:
 - Support URL: `https://flyer1.github.io/vexilla-support/`
 - Privacy Policy URL: `https://flyer1.github.io/vexilla-support/privacy.html`
 
-## Before App Store submission
+## Release checks
 
 - Create and verify the dedicated `vexilla.support@gmail.com` account used in the site links.
-- Reconcile the privacy policy with the exact submitted iOS build.
-- Remove the pre-release notice after that review.
-- Confirm whether the build includes analytics, advertising, iCloud sync, crash reporting, or other third-party SDKs and update the policy and App Store privacy answers accordingly.
+- Reconcile the privacy policy with each submitted iOS build and update it when data practices change.
+- Confirm FlagCDN, StoreKit, optional Game Center, analytics, advertising, sync, and crash-reporting behavior before each release.
 - Test every support and privacy link on iPhone.
 
 ## Local preview
