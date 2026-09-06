@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Vexilla folded flag mark</title>
+  <defs>
+    <linearGradient id="site-gradient" x1="112" y1="88" x2="900" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00f2fe"/>
+      <stop offset="0.52" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#9d4edd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="238" fill="url(#site-gradient)"/>
+  <g fill="#fff9f5" transform="translate(-4 51) translate(512 512) scale(1.12) translate(-512 -512)">
+    <path d="M210 337C224 320 246 315 265 315c30 3 50 22 66 53l171 309c-110-47-204-50-292-5V337Z"/>
+    <path d="M530 680l182-348c11-17 28-28 50-37l52-25v354c-77 56-168 81-284 56Z"/>
+  </g>
+  <path fill="#fff9f5" transform="translate(-3.3359375 -54.46875) translate(512 512) scale(1.12) translate(-512 -512)" d="M348 287c88-3 146 59 240 59 25 0 44-5 63-9L519 529 348 287Z"/>
+</svg>

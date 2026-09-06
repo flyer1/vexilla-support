@@ -119,18 +119,12 @@ a {
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
   width: 42px;
   height: 42px;
   flex: 0 0 auto;
-  place-items: center;
   border-radius: 13px;
-  color: white;
-  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
   box-shadow: 0 0 20px rgba(0, 242, 254, 0.32);
-  font-family: var(--font-title);
-  font-size: 1.25rem;
-  font-weight: 800;
 }
 
 .site-header nav {
